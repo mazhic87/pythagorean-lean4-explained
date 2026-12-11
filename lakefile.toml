@@ -1,0 +1,6 @@
+name = "pythagorean"
+version = "0.1.0"
+defaultTargets = ["Pythagorean"]
+
+[[lean_lib]]
+name = "Pythagorean"
